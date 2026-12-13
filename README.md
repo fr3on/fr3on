@@ -26,6 +26,5 @@ I enjoy tackling complex challenges, especially where agility, open-source techn
 
 ### Contacts
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-fr3on-0A66C2)](https://www.linkedin.com/in/fr3on/)
-[![Medium](https://img.shields.io/badge/Medium-@fr3on-000000?logo=medium&logoColor=white)](https://medium.com/@fr3on/)
 [![Writing](https://img.shields.io/badge/Writing-0x200.com-3b82f6)](https://0x200.com/writing)
 [![Sutur](https://img.shields.io/badge/Sutur-fr3on-c8873a)](https://sutur.ink/u/fr3on)
